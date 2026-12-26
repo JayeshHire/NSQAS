@@ -1,7 +1,7 @@
-# Streamlit Pro - Data Science Platform
+# IoT Data Quality ascertainment system
 
 ## Overview
-A comprehensive data science platform built with Streamlit that allows users to manage datasets, upload models, and perform data analysis. The platform features OAuth authentication with Google and provides different functionalities for authenticated and non-authenticated users.
+IoT Data Quality ascertainment system is designed to facilitate the model owners to find an appropriate data set for their models. It rates the dataset based on the model. This system runs a set of algorithms on the dataset and finds which dataset is best of a particular model. This is also a rating system. It rates each dataset based on it's level of appropriation for each model.
 
 ## Features
 - **User Authentication**: Google OAuth integration for secure user access
